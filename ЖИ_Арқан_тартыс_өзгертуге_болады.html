@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<title>Ана ақылымен, қыз қылығымен</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(to right,#ffb6d9,#ffd6ec);
+}
+
+/* беттер */
+
+.page{
+display:none;
+height:100vh;
+}
+
+.active{
+display:flex;
+}
+
+/* басты бет */
+
+.container{
+display:flex;
+align-items:center;
+justify-content:center;
+width:100%;
+}
+
+.left{
+width:40%;
+text-align:center;
+}
+
+.left img{
+width:360px;
+border-radius:20px;
+box-shadow:0 0 20px #c2185b;
+}
+
+.right{
+width:60%;
+text-align:center;
+}
+
+.school{
+font-size:32px;
+color:#880e4f;
+margin-bottom:20px;
+font-weight:bold;
+}
+
+.title{
+font-size:55px;
+color:#c2185b;
+font-weight:bold;
+line-height:1.3;
+}
+
+/* кнопка */
+
+button{
+margin-top:40px;
+padding:15px 45px;
+font-size:22px;
+background:#e91e63;
+color:white;
+border:none;
+border-radius:12px;
+cursor:pointer;
+box-shadow:0 0 10px #c2185b;
+}
+
+button:hover{
+background:#ad1457;
+}
+
+/* 2 бет */
+
+.round-container{
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.header{
+font-size:45px;
+color:#ad1457;
+margin-bottom:30px;
+font-weight:bold;
+}
+
+.round{
+background:white;
+width:60%;
+margin:15px;
+padding:20px;
+border-radius:18px;
+box-shadow:0 0 15px #f48fb1;
+font-size:25px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Басты бет -->
+
+<div id="home" class="page active container">
+
+<div class="left">
+<img src="ana_kiz.jpg" alt="Ана мен қыз">
+</div>
+
+<div class="right">
+
+<div class="school">
+М.Әбдіхалықов атындағы мектеп-гимназиясы
+</div>
+
+<div class="title">
+Ана ақылымен,<br>
+қыз қылығымен<br>
+сайысы
+</div>
+
+<button onclick="showPage('rounds')">
+Сайыс кезеңдері
+</button>
+
+</div>
+
+</div>
+
+<!-- Кезеңдер беті -->
+
+<div id="rounds" class="page round-container">
+
+<div class="header">
+Сайыс 5 кезеңнен тұрады
+</div>
+
+<div class="round">
+1 тур – <b>"Ана сұлу көрінер қызыменен"</b>
+</div>
+
+<div class="round">
+2 тур – <b>"Ойлы болса, озып көр"</b>
+</div>
+
+<div class="round">
+3 тур – <b>"Сәнді шаш үлгісі"</b>
+</div>
+
+<div class="round">
+4 тур – <b>"Ас мәзірі – дәм думан"</b>
+</div>
+
+<div class="round">
+5 тур – <b>"Өнерлі отбасы"</b>
+</div>
+
+<button onclick="showPage('home')">
+Басты бетке оралу
+</button>
+
+</div>
+
+<script>
+
+function showPage(page){
+
+document.getElementById("home").style.display="none";
+document.getElementById("rounds").style.display="none";
+
+document.getElementById(page).style.display="flex";
+
+}
+
+</script>
+
+</body>
+</html>
